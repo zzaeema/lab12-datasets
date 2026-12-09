@@ -1,0 +1,151 @@
+Patient_ID,Patient_Name,Age,Gender,Blood_Group,Department,Diagnosis,Doctor,Admission_Date,Discharge_Date,Length_of_Stay_Days,Bill_Amount_PKR,Insurance,Outcome
+P0001,Bilal Hussain,45,Female,B+,Gynecology,Normal Delivery,Dr. Sana Raza,2026-06-11,2026-06-24,13,116386,Yes,Recovered
+P0002,Maryam Ahmed,18,Male,B+,General Medicine,Dengue Fever,Dr. Amna Ahmed,2026-07-24,2026-08-05,12,201852,No,Recovered
+P0003,Zainab Ahmed,84,Female,B+,Cardiology,Hypertension,Dr. Saad Raza,2026-04-18,2026-04-28,10,204500,Yes,Recovered
+P0004,Mehwish Butt,5,Female,B+,Pediatrics,Asthma,Dr. Saad Raza,2026-03-15,2026-03-25,10,206717,No,Recovered
+P0005,Omar Khan,21,Male,A+,Neurology,Epilepsy,Dr. Sana Chaudhry,2026-09-26,2026-09-29,3,40982,No,Referred
+P0006,Noor Malik,26,Female,A+,Neurology,Epilepsy,Dr. Usman Raza,2026-08-30,2026-09-04,5,76515,Yes,Recovered
+P0007,Omar Raza,14,Female,O-,Pediatrics,Pneumonia,Dr. Saad Raza,2026-06-07,2026-06-14,7,194112,Yes,Deceased
+P0008,Kamran Hussain,64,Male,O-,Orthopedics,Back Pain,Dr. Omar Ahmed,2026-09-28,2026-09-30,2,21602,No,Recovered
+P0009,Ahmed Ahmed,81,Male,O+,General Medicine,Gastroenteritis,Dr. Amna Ahmed,2026-06-21,2026-06-25,4,111295,No,Improved
+P0010,Amna Khan,26,Female,B+,General Medicine,Dengue Fever,Dr. Amna Ahmed,2026-04-14,2026-04-15,1,12918,No,Improved
+P0011,Amna Chaudhry,10,Male,B+,Pediatrics,Pneumonia,Dr. Ayesha Iqbal,2026-08-26,2026-09-01,6,70551,No,Recovered
+P0012,Kamran Chaudhry,21,Female,A+,Orthopedics,Back Pain,Dr. Sana Sheikh,2026-02-11,2026-02-24,13,298650,Yes,Improved
+P0013,Saad Raza,68,Female,O+,General Medicine,Typhoid,Dr. Amna Ahmed,2026-05-07,2026-05-17,10,142857,Yes,Deceased
+P0014,Asad Hussain,50,Male,O+,General Medicine,Gastroenteritis,Dr. Amna Ahmed,2026-05-04,2026-05-14,10,263636,No,Deceased
+P0015,Ali Iqbal,12,Female,A+,Pediatrics,Asthma,Dr. Saad Raza,2026-10-24,2026-11-05,12,297804,Yes,Improved
+P0016,Bilal Qureshi,10,Female,A+,Pediatrics,Asthma,Dr. Ayesha Iqbal,2026-05-30,2026-06-06,7,152016,No,Recovered
+P0017,Saad Chaudhry,27,Female,O+,Neurology,Migraine,Dr. Usman Raza,2026-07-12,2026-07-25,13,117128,No,Recovered
+P0018,Mehwish Butt,1,Female,AB+,Pediatrics,Diarrhea,Dr. Saad Raza,2026-02-12,2026-02-19,7,122484,No,Recovered
+P0019,Saad Qureshi,43,Male,B+,Orthopedics,Osteoarthritis,Dr. Sana Sheikh,2026-07-10,2026-07-17,7,199637,Yes,Recovered
+P0020,Mehwish Malik,59,Male,O-,General Medicine,Dengue Fever,Dr. Hira Khan,2026-05-03,2026-05-12,9,247566,Yes,Improved
+P0021,Hira Hussain,62,Female,B+,Neurology,Stroke,Dr. Usman Raza,2026-10-13,2026-10-21,8,113168,No,Recovered
+P0022,Usman Ahmed,49,Female,O-,Orthopedics,Back Pain,Dr. Omar Ahmed,2026-09-19,2026-09-29,10,92591,No,Improved
+P0023,Zainab Ahmed,29,Male,O+,Neurology,Migraine,Dr. Sana Chaudhry,2026-08-03,2026-08-16,13,214811,No,Recovered
+P0024,Mehwish Qureshi,38,Female,A+,Cardiology,Arrhythmia,Dr. Zainab Ahmed,2026-05-29,2026-06-12,14,154370,Yes,Referred
+P0025,Ahmed Chaudhry,70,Male,A+,General Medicine,Gastroenteritis,Dr. Amna Ahmed,2026-08-13,2026-08-15,2,27500,No,Improved
+P0026,Sana Qureshi,72,Female,B+,General Medicine,Diabetes,Dr. Hira Khan,2026-01-31,2026-02-07,7,187798,Yes,Recovered
+P0027,Imran Raza,85,Male,O+,Cardiology,Coronary Artery Disease,Dr. Zainab Ahmed,2026-07-23,2026-07-25,2,57007,No,Improved
+P0028,Bilal Butt,39,Male,A+,Orthopedics,Fracture,Dr. Omar Ahmed,2026-09-25,2026-10-01,6,132427,Yes,Recovered
+P0029,Hira Ahmed,19,Male,A-,Cardiology,Arrhythmia,Dr. Saad Raza,2026-10-09,2026-10-21,12,146275,No,Recovered
+P0030,Kamran Iqbal,65,Female,AB+,Cardiology,Coronary Artery Disease,Dr. Zainab Ahmed,2026-02-04,2026-02-13,9,74919,No,Recovered
+P0031,Fatima Khan,36,Female,O+,Gynecology,C-Section,Dr. Sana Raza,2026-07-28,2026-07-29,1,14646,No,Referred
+P0032,Saad Hussain,30,Male,B+,General Medicine,Gastroenteritis,Dr. Hira Khan,2026-01-14,2026-01-16,2,57742,Yes,Recovered
+P0033,Hira Chaudhry,1,Male,O+,Pediatrics,Asthma,Dr. Ayesha Iqbal,2026-05-25,2026-06-03,9,97580,No,Recovered
+P0034,Imran Qureshi,74,Male,A-,Orthopedics,Osteoarthritis,Dr. Sana Sheikh,2026-02-11,2026-02-12,1,17444,No,Recovered
+P0035,Sana Qureshi,71,Male,B+,General Medicine,Dengue Fever,Dr. Hira Khan,2026-01-22,2026-01-27,5,72221,No,Recovered
+P0036,Ayesha Raza,27,Male,B+,Orthopedics,Osteoarthritis,Dr. Sana Sheikh,2026-09-06,2026-09-19,13,142290,Yes,Improved
+P0037,Zainab Ahmed,58,Male,A+,General Medicine,Diabetes,Dr. Hira Khan,2026-03-10,2026-03-18,8,229082,No,Recovered
+P0038,Hira Qureshi,14,Male,O+,Pediatrics,Diarrhea,Dr. Saad Raza,2026-04-03,2026-04-14,11,89614,Yes,Improved
+P0039,Ali Iqbal,54,Female,O+,Gynecology,C-Section,Dr. Sana Raza,2026-10-27,2026-11-09,13,325779,Yes,Recovered
+P0040,Ayesha Khan,9,Female,A+,Pediatrics,Pneumonia,Dr. Saad Raza,2026-06-06,2026-06-08,2,23993,No,Recovered
+P0041,Ali Raza,46,Female,O+,Gynecology,C-Section,Dr. Sana Raza,2026-02-08,2026-02-10,2,39663,No,Improved
+P0042,Usman Iqbal,65,Female,B+,Gynecology,Normal Delivery,Dr. Usman Sheikh,2026-10-15,2026-10-21,6,171565,No,Referred
+P0043,Rabia Malik,3,Male,B+,Pediatrics,Pneumonia,Dr. Ayesha Iqbal,2026-09-28,2026-10-01,3,50521,Yes,Recovered
+P0044,Ayesha Iqbal,10,Male,B+,Pediatrics,Diarrhea,Dr. Ayesha Iqbal,2026-09-02,2026-09-07,5,139121,Yes,Recovered
+P0045,Mehwish Khan,39,Male,A+,Neurology,Epilepsy,Dr. Sana Chaudhry,2026-02-04,2026-02-06,2,18035,Yes,Referred
+P0046,Mehwish Chaudhry,7,Male,B+,Pediatrics,Diarrhea,Dr. Ayesha Iqbal,2026-03-24,2026-04-06,13,114769,Yes,Referred
+P0047,Ahmed Iqbal,37,Female,AB+,Gynecology,Normal Delivery,Dr. Usman Sheikh,2026-06-08,2026-06-21,13,357941,Yes,Recovered
+P0048,Kamran Sheikh,22,Male,AB+,Neurology,Stroke,Dr. Usman Raza,2026-07-19,2026-07-31,12,297582,Yes,Recovered
+P0049,Hira Chaudhry,68,Female,O+,Orthopedics,Fracture,Dr. Sana Sheikh,2026-08-12,2026-08-26,14,277483,Yes,Recovered
+P0050,Kamran Qureshi,9,Male,O+,Pediatrics,Asthma,Dr. Saad Raza,2026-03-11,2026-03-24,13,385250,No,Recovered
+P0051,Sana Iqbal,21,Female,B+,Orthopedics,Back Pain,Dr. Omar Ahmed,2026-10-26,2026-11-02,7,171543,Yes,Improved
+P0052,Ahmed Butt,4,Male,AB+,Pediatrics,Pneumonia,Dr. Saad Raza,2026-10-07,2026-10-08,1,9051,Yes,Recovered
+P0053,Bilal Malik,13,Male,B+,Pediatrics,Asthma,Dr. Saad Raza,2026-04-30,2026-05-14,14,137125,Yes,Recovered
+P0054,Bilal Malik,52,Male,O-,General Medicine,Typhoid,Dr. Hira Khan,2026-06-16,2026-06-30,14,417778,Yes,Recovered
+P0055,Omar Malik,65,Male,O+,Orthopedics,Osteoarthritis,Dr. Omar Ahmed,2026-01-08,2026-01-14,6,113105,Yes,Improved
+P0056,Rabia Sheikh,71,Female,O+,Neurology,Epilepsy,Dr. Usman Raza,2026-02-25,2026-03-08,11,315667,Yes,Recovered
+P0057,Fatima Ahmed,73,Female,B+,Gynecology,Anemia,Dr. Sana Raza,2026-08-24,2026-09-04,11,180238,Yes,Recovered
+P0058,Omar Raza,68,Male,A+,Neurology,Migraine,Dr. Sana Chaudhry,2026-05-18,2026-05-30,12,319116,No,Improved
+P0059,Hamza Butt,76,Female,A+,Gynecology,Normal Delivery,Dr. Sana Raza,2026-07-21,2026-07-28,7,182265,Yes,Improved
+P0060,Amna Butt,12,Male,B+,Pediatrics,Diarrhea,Dr. Saad Raza,2026-08-10,2026-08-23,13,315691,No,Improved
+P0061,Hamza Iqbal,48,Female,O+,Gynecology,C-Section,Dr. Sana Raza,2026-10-24,2026-10-28,4,56117,No,Improved
+P0062,Maryam Sheikh,29,Female,O+,Orthopedics,Fracture,Dr. Sana Sheikh,2026-07-15,2026-07-26,11,251537,No,Improved
+P0063,Rabia Sheikh,53,Male,A+,Cardiology,Hypertension,Dr. Saad Raza,2026-10-10,2026-10-19,9,191024,No,Recovered
+P0064,Sana Hussain,83,Male,O+,Neurology,Stroke,Dr. Sana Chaudhry,2026-10-26,2026-10-29,3,84263,Yes,Referred
+P0065,Hira Hussain,79,Male,A+,General Medicine,Diabetes,Dr. Hira Khan,2026-05-29,2026-06-03,5,124242,Yes,Improved
+P0066,Hamza Khan,10,Male,O+,Pediatrics,Asthma,Dr. Saad Raza,2026-05-01,2026-05-12,11,93265,No,Recovered
+P0067,Maryam Hussain,84,Female,B+,Orthopedics,Fracture,Dr. Sana Sheikh,2026-04-16,2026-04-29,13,329853,No,Recovered
+P0068,Rabia Raza,80,Female,A-,Gynecology,Anemia,Dr. Sana Raza,2026-08-23,2026-09-01,9,228737,No,Improved
+P0069,Noor Iqbal,65,Female,B+,Neurology,Migraine,Dr. Usman Raza,2026-03-25,2026-03-27,2,48780,No,Recovered
+P0070,Omar Qureshi,51,Male,O-,General Medicine,Gastroenteritis,Dr. Hira Khan,2026-04-03,2026-04-05,2,51130,No,Improved
+P0071,Hamza Chaudhry,19,Female,A+,Gynecology,Normal Delivery,Dr. Usman Sheikh,2026-06-30,2026-07-06,6,99929,No,Recovered
+P0072,Ali Qureshi,23,Male,B+,Orthopedics,Fracture,Dr. Sana Sheikh,2026-06-28,2026-07-06,8,226665,Yes,Improved
+P0073,Amna Sheikh,62,Male,A+,Orthopedics,Back Pain,Dr. Sana Sheikh,2026-07-11,2026-07-24,13,262746,Yes,Improved
+P0074,Ahmed Khan,35,Female,B+,Orthopedics,Osteoarthritis,Dr. Omar Ahmed,2026-07-29,2026-08-01,3,42200,Yes,Recovered
+P0075,Bilal Hussain,6,Male,O-,Pediatrics,Diarrhea,Dr. Saad Raza,2026-10-09,2026-10-23,14,399362,No,Recovered
+P0076,Fatima Malik,4,Female,A+,Pediatrics,Asthma,Dr. Ayesha Iqbal,2026-05-05,2026-05-07,2,39944,No,Recovered
+P0077,Asad Qureshi,39,Female,O+,Neurology,Epilepsy,Dr. Sana Chaudhry,2026-07-03,2026-07-11,8,233163,No,Recovered
+P0078,Usman Hussain,68,Male,B+,General Medicine,Diabetes,Dr. Amna Ahmed,2026-02-18,2026-02-28,10,116736,No,Recovered
+P0079,Noor Chaudhry,79,Female,A+,Gynecology,Normal Delivery,Dr. Sana Raza,2026-08-07,2026-08-13,6,136559,No,Improved
+P0080,Fatima Ahmed,55,Female,B+,Gynecology,Anemia,Dr. Sana Raza,2026-01-03,2026-01-09,6,166084,No,Deceased
+P0081,Ayesha Sheikh,14,Female,O+,Pediatrics,Asthma,Dr. Ayesha Iqbal,2026-08-11,2026-08-16,5,131204,No,Recovered
+P0082,Asad Hussain,9,Female,B+,Pediatrics,Pneumonia,Dr. Ayesha Iqbal,2026-02-08,2026-02-15,7,73615,No,Recovered
+P0083,Ayesha Butt,27,Male,B+,Neurology,Epilepsy,Dr. Sana Chaudhry,2026-01-20,2026-01-22,2,17657,No,Recovered
+P0084,Asad Iqbal,21,Male,A+,Orthopedics,Osteoarthritis,Dr. Sana Sheikh,2026-06-03,2026-06-07,4,76797,Yes,Recovered
+P0085,Bilal Hussain,37,Female,B+,General Medicine,Diabetes,Dr. Hira Khan,2026-02-22,2026-03-05,11,221831,Yes,Recovered
+P0086,Imran Raza,26,Male,B+,General Medicine,Diabetes,Dr. Hira Khan,2026-07-12,2026-07-25,13,387907,Yes,Improved
+P0087,Asad Malik,35,Male,O+,Neurology,Stroke,Dr. Usman Raza,2026-09-09,2026-09-20,11,251063,No,Recovered
+P0088,Hamza Malik,36,Male,B-,General Medicine,Dengue Fever,Dr. Hira Khan,2026-01-11,2026-01-12,1,13755,Yes,Improved
+P0089,Sana Butt,51,Male,O+,Cardiology,Coronary Artery Disease,Dr. Zainab Ahmed,2026-04-03,2026-04-14,11,147244,No,Recovered
+P0090,Kamran Malik,73,Female,A+,Neurology,Stroke,Dr. Usman Raza,2026-06-08,2026-06-15,7,65742,No,Improved
+P0091,Ayesha Raza,18,Male,O+,Neurology,Stroke,Dr. Sana Chaudhry,2026-08-25,2026-09-05,11,156566,No,Recovered
+P0092,Asad Malik,85,Female,O-,Cardiology,Hypertension,Dr. Saad Raza,2026-05-10,2026-05-24,14,378221,No,Improved
+P0093,Amna Khan,43,Female,O+,Orthopedics,Fracture,Dr. Sana Sheikh,2026-01-13,2026-01-15,2,53641,No,Referred
+P0094,Ahmed Sheikh,38,Female,A-,Orthopedics,Back Pain,Dr. Omar Ahmed,2026-04-13,2026-04-26,13,291331,No,Recovered
+P0095,Imran Chaudhry,5,Male,A+,Pediatrics,Diarrhea,Dr. Saad Raza,2026-02-08,2026-02-21,13,283322,No,Improved
+P0096,Noor Qureshi,72,Female,B+,Orthopedics,Fracture,Dr. Omar Ahmed,2026-05-15,2026-05-23,8,65556,No,Improved
+P0097,Maryam Khan,43,Male,AB+,Neurology,Stroke,Dr. Usman Raza,2026-02-01,2026-02-05,4,36249,Yes,Referred
+P0098,Hira Iqbal,1,Male,O+,Pediatrics,Asthma,Dr. Ayesha Iqbal,2026-01-21,2026-01-24,3,50359,No,Recovered
+P0099,Noor Sheikh,80,Male,AB+,Orthopedics,Osteoarthritis,Dr. Sana Sheikh,2026-02-15,2026-02-27,12,275099,Yes,Recovered
+P0100,Amna Hussain,34,Female,A+,Gynecology,C-Section,Dr. Sana Raza,2026-06-12,2026-06-23,11,179383,Yes,Improved
+P0101,Fatima Raza,67,Male,A+,General Medicine,Gastroenteritis,Dr. Hira Khan,2026-04-03,2026-04-11,8,154631,No,Recovered
+P0102,Bilal Hussain,8,Female,O+,Pediatrics,Diarrhea,Dr. Ayesha Iqbal,2026-10-10,2026-10-19,9,146394,Yes,Recovered
+P0103,Ali Butt,6,Male,B+,Pediatrics,Diarrhea,Dr. Ayesha Iqbal,2026-04-23,2026-04-26,3,37941,Yes,Referred
+P0104,Amna Butt,67,Female,A+,Gynecology,C-Section,Dr. Sana Raza,2026-07-20,2026-07-31,11,311727,No,Recovered
+P0105,Usman Khan,13,Male,B+,Pediatrics,Asthma,Dr. Ayesha Iqbal,2026-09-17,2026-10-01,14,344923,No,Recovered
+P0106,Hira Chaudhry,67,Male,O+,Cardiology,Coronary Artery Disease,Dr. Zainab Ahmed,2026-10-21,2026-11-02,12,301092,Yes,Recovered
+P0107,Omar Qureshi,83,Male,B+,Cardiology,Coronary Artery Disease,Dr. Zainab Ahmed,2026-04-14,2026-04-21,7,75644,No,Recovered
+P0108,Imran Hussain,2,Female,B+,Pediatrics,Asthma,Dr. Ayesha Iqbal,2026-06-10,2026-06-21,11,201893,Yes,Recovered
+P0109,Maryam Iqbal,23,Male,B+,General Medicine,Typhoid,Dr. Hira Khan,2026-01-14,2026-01-24,10,231967,Yes,Referred
+P0110,Asad Iqbal,51,Male,O+,Orthopedics,Fracture,Dr. Omar Ahmed,2026-04-10,2026-04-14,4,115061,No,Recovered
+P0111,Maryam Butt,72,Female,O+,Neurology,Stroke,Dr. Sana Chaudhry,2026-06-25,2026-06-28,3,75916,No,Improved
+P0112,Imran Chaudhry,19,Male,B+,Orthopedics,Back Pain,Dr. Omar Ahmed,2026-06-22,2026-06-27,5,102349,No,Recovered
+P0113,Hamza Butt,20,Male,O+,Cardiology,Arrhythmia,Dr. Zainab Ahmed,2026-07-31,2026-08-02,2,29850,No,Improved
+P0114,Zainab Qureshi,75,Female,B+,Cardiology,Arrhythmia,Dr. Saad Raza,2026-09-11,2026-09-25,14,152977,Yes,Recovered
+P0115,Rabia Butt,45,Female,B+,Gynecology,Normal Delivery,Dr. Usman Sheikh,2026-07-02,2026-07-03,1,16741,No,Improved
+P0116,Ayesha Khan,19,Female,O+,Cardiology,Arrhythmia,Dr. Zainab Ahmed,2026-07-19,2026-07-27,8,131233,No,Improved
+P0117,Maryam Khan,55,Female,B+,Gynecology,C-Section,Dr. Sana Raza,2026-08-05,2026-08-06,1,21640,No,Improved
+P0118,Bilal Khan,63,Female,B+,Cardiology,Coronary Artery Disease,Dr. Saad Raza,2026-03-10,2026-03-23,13,151594,Yes,Recovered
+P0119,Bilal Ahmed,52,Female,O+,Gynecology,C-Section,Dr. Usman Sheikh,2026-03-21,2026-03-30,9,175355,No,Recovered
+P0120,Maryam Iqbal,26,Female,A+,Gynecology,Anemia,Dr. Usman Sheikh,2026-02-20,2026-03-03,11,121178,No,Deceased
+P0121,Ayesha Qureshi,21,Female,O+,General Medicine,Typhoid,Dr. Amna Ahmed,2026-01-01,2026-01-12,11,208713,Yes,Recovered
+P0122,Zainab Raza,71,Male,B+,Orthopedics,Osteoarthritis,Dr. Sana Sheikh,2026-01-25,2026-01-30,5,70695,Yes,Referred
+P0123,Usman Malik,41,Male,A+,Neurology,Epilepsy,Dr. Sana Chaudhry,2026-10-07,2026-10-12,5,70058,Yes,Improved
+P0124,Maryam Butt,48,Female,B+,Gynecology,Normal Delivery,Dr. Sana Raza,2026-04-11,2026-04-21,10,89449,No,Recovered
+P0125,Saad Khan,11,Female,AB+,Pediatrics,Diarrhea,Dr. Saad Raza,2026-06-26,2026-06-30,4,97337,No,Improved
+P0126,Bilal Raza,27,Female,B+,Gynecology,C-Section,Dr. Usman Sheikh,2026-08-08,2026-08-13,5,127988,Yes,Recovered
+P0127,Ahmed Sheikh,13,Female,A+,Pediatrics,Asthma,Dr. Ayesha Iqbal,2026-04-07,2026-04-08,1,19486,No,Recovered
+P0128,Fatima Iqbal,55,Female,B+,Orthopedics,Osteoarthritis,Dr. Omar Ahmed,2026-03-11,2026-03-14,3,27808,Yes,Recovered
+P0129,Hira Chaudhry,10,Female,B+,Pediatrics,Diarrhea,Dr. Saad Raza,2026-04-13,2026-04-21,8,202575,No,Recovered
+P0130,Maryam Sheikh,73,Female,B+,Gynecology,Normal Delivery,Dr. Sana Raza,2026-08-17,2026-08-28,11,216106,No,Deceased
+P0131,Ayesha Iqbal,5,Female,O+,Pediatrics,Pneumonia,Dr. Saad Raza,2026-09-22,2026-10-02,10,95202,Yes,Deceased
+P0132,Hamza Chaudhry,20,Male,A+,Orthopedics,Back Pain,Dr. Sana Sheikh,2026-07-03,2026-07-09,6,72654,No,Recovered
+P0133,Usman Hussain,18,Male,B+,Cardiology,Coronary Artery Disease,Dr. Zainab Ahmed,2026-04-04,2026-04-12,8,173310,No,Improved
+P0134,Ali Malik,63,Female,B+,Cardiology,Arrhythmia,Dr. Zainab Ahmed,2026-04-23,2026-05-02,9,137022,Yes,Recovered
+P0135,Ayesha Chaudhry,69,Male,B+,Neurology,Epilepsy,Dr. Sana Chaudhry,2026-07-01,2026-07-08,7,138227,No,Recovered
+P0136,Bilal Raza,44,Male,AB+,Orthopedics,Osteoarthritis,Dr. Omar Ahmed,2026-02-17,2026-02-18,1,27471,Yes,Improved
+P0137,Noor Ahmed,76,Male,B+,Cardiology,Coronary Artery Disease,Dr. Zainab Ahmed,2026-09-12,2026-09-25,13,281712,No,Recovered
+P0138,Maryam Khan,11,Male,B+,Pediatrics,Asthma,Dr. Saad Raza,2026-08-18,2026-08-19,1,24524,Yes,Improved
+P0139,Saad Butt,33,Male,B+,Orthopedics,Fracture,Dr. Sana Sheikh,2026-09-21,2026-09-23,2,27205,No,Recovered
+P0140,Imran Qureshi,79,Male,O+,Orthopedics,Osteoarthritis,Dr. Sana Sheikh,2026-09-16,2026-09-20,4,76944,Yes,Recovered
+P0141,Hira Qureshi,27,Female,B-,Gynecology,Anemia,Dr. Usman Sheikh,2026-07-07,2026-07-15,8,169882,Yes,Recovered
+P0142,Ali Sheikh,14,Female,O+,Pediatrics,Asthma,Dr. Ayesha Iqbal,2026-02-21,2026-03-04,11,225219,No,Improved
+P0143,Fatima Butt,30,Male,B+,Orthopedics,Osteoarthritis,Dr. Sana Sheikh,2026-10-10,2026-10-20,10,117784,Yes,Recovered
+P0144,Ayesha Qureshi,72,Male,A+,Neurology,Epilepsy,Dr. Sana Chaudhry,2026-04-02,2026-04-06,4,111957,No,Recovered
+P0145,Hira Hussain,82,Female,B+,Orthopedics,Back Pain,Dr. Sana Sheikh,2026-01-25,2026-02-01,7,90969,No,Improved
+P0146,Saad Iqbal,25,Female,B+,Orthopedics,Osteoarthritis,Dr. Sana Sheikh,2026-09-06,2026-09-09,3,61846,Yes,Improved
+P0147,Omar Qureshi,33,Female,A+,Gynecology,Anemia,Dr. Usman Sheikh,2026-07-15,2026-07-24,9,177383,No,Recovered
+P0148,Sana Malik,69,Male,B+,Cardiology,Coronary Artery Disease,Dr. Zainab Ahmed,2026-07-30,2026-08-03,4,113571,No,Recovered
+P0149,Rabia Butt,7,Female,B+,Pediatrics,Diarrhea,Dr. Ayesha Iqbal,2026-10-08,2026-10-16,8,129141,No,Recovered
+P0150,Bilal Qureshi,8,Female,O+,Pediatrics,Diarrhea,Dr. Ayesha Iqbal,2026-10-13,2026-10-19,6,110124,Yes,Improved

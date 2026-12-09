@@ -1,0 +1,201 @@
+Freelancer_ID,Country,Platform,Category,Experience_Level,Years_Experience,Hourly_Rate_USD,Jobs_Completed,Total_Earnings_USD,Rating,Job_Success_Percent,Top_Client_Region
+F0001,Brazil,Fiverr,Content Writing,Intermediate,3,28.8,0,0.0,,,Australia
+F0002,Brazil,Toptal,Content Writing,Entry,1,8.57,24,5506.32,4.4,88.0,North America
+F0003,Nigeria,Freelancer.com,Graphic Design,Intermediate,5,13.6,38,8486.62,4.3,77.0,Australia
+F0004,Bangladesh,Freelancer.com,Translation,Intermediate,3,22.28,28,24003.48,4.8,70.0,Australia
+F0005,Egypt,Fiverr,Data Entry,Intermediate,4,8.32,4,717.48,4.6,77.0,Australia
+F0006,Brazil,Upwork,Digital Marketing,Entry,1,18.2,33,7790.6,4.8,70.0,Asia
+F0007,United States,Freelancer.com,Virtual Assistant,Entry,1,8.7,25,4314.41,4.4,82.0,Australia
+F0008,Nigeria,Fiverr,Content Writing,Entry,0,7.57,38,6784.06,4.2,87.0,Europe
+F0009,Pakistan,Freelancer.com,Web Development,Expert,6,63.76,24,19904.04,4.3,93.0,Europe
+F0010,Philippines,Fiverr,Virtual Assistant,Entry,1,8.98,1,277.2,4.5,94.0,North America
+F0011,Ukraine,Freelancer.com,Graphic Design,Entry,0,13.95,15,4362.55,4.8,99.0,North America
+F0012,Brazil,Upwork,Mobile App Development,Intermediate,5,67.61,12,11783.61,4.6,85.0,Australia
+F0013,Nigeria,Upwork,Content Writing,Intermediate,4,23.85,54,38004.41,4.3,82.0,Middle East
+F0014,United Kingdom,PeoplePerHour,Virtual Assistant,Entry,2,4.59,15,1855.75,4.7,75.0,Australia
+F0015,Nigeria,Fiverr,Web Development,Expert,8,36.23,99,113107.69,4.4,95.0,Australia
+F0016,United Kingdom,Fiverr,Data Entry,Expert,7,13.34,45,23676.28,4.7,82.0,Australia
+F0017,United Kingdom,PeoplePerHour,Data Science,Expert,6,102.87,117,322066.43,4.6,84.0,Europe
+F0018,United States,Fiverr,Virtual Assistant,Entry,2,4.5,35,5974.0,4.8,91.0,Middle East
+F0019,Nigeria,Upwork,Content Writing,Expert,8,15.73,93,49246.68,4.7,97.0,Europe
+F0020,United States,Fiverr,Content Writing,Entry,2,8.33,34,7003.38,4.3,88.0,Australia
+F0021,Ukraine,Upwork,Video Editing,Intermediate,5,17.06,18,5199.56,4.0,91.0,Europe
+F0022,United States,Fiverr,Graphic Design,Expert,8,41.42,78,64666.85,4.3,94.0,Europe
+F0023,Bangladesh,Freelancer.com,Content Writing,Expert,6,37.42,48,28487.02,4.6,76.0,Middle East
+F0024,Philippines,Upwork,Data Entry,Entry,1,3.26,3,189.97,4.1,94.0,Australia
+F0025,Pakistan,Freelancer.com,Digital Marketing,Expert,8,46.63,30,15256.55,5.0,90.0,Middle East
+F0026,Philippines,Upwork,Content Writing,Entry,1,9.5,27,8290.62,3.8,83.0,Asia
+F0027,Egypt,Freelancer.com,Data Entry,Entry,1,2.94,36,4184.82,4.7,100.0,North America
+F0028,Brazil,Fiverr,Data Science,Expert,7,134.62,99,483816.23,4.0,72.0,North America
+F0029,Ukraine,Upwork,Digital Marketing,Entry,1,6.27,10,1075.14,5.0,96.0,Asia
+F0030,Philippines,Freelancer.com,Translation,Intermediate,3,14.92,62,35820.55,4.5,84.0,Asia
+F0031,United Kingdom,Freelancer.com,Data Science,Intermediate,4,30.18,60,46125.43,5.0,75.0,Australia
+F0032,India,Fiverr,Content Writing,Entry,0,17.87,0,0.0,,,Australia
+F0033,Brazil,Fiverr,Mobile App Development,Entry,2,19.32,27,10867.55,4.4,89.0,Europe
+F0034,United Kingdom,Upwork,Mobile App Development,Entry,2,31.68,30,24257.01,4.1,85.0,Asia
+F0035,Ukraine,Fiverr,Web Development,Entry,1,32.57,1,1059.01,4.8,74.0,Europe
+F0036,Ukraine,Freelancer.com,Digital Marketing,Expert,8,38.44,6,7112.55,4.2,78.0,Asia
+F0037,Brazil,Upwork,Data Entry,Intermediate,4,9.51,30,11276.55,4.7,93.0,North America
+F0038,India,Upwork,Video Editing,Expert,7,47.16,54,38451.65,4.2,98.0,Australia
+F0039,United Kingdom,Upwork,Translation,Expert,8,31.14,36,16836.62,4.4,83.0,Asia
+F0040,Ukraine,Upwork,Virtual Assistant,Expert,6,20.31,54,26968.6,4.4,89.0,Australia
+F0041,Ukraine,Freelancer.com,Data Science,Intermediate,3,34.55,26,12512.35,4.6,73.0,Middle East
+F0042,Pakistan,Fiverr,Digital Marketing,Intermediate,5,37.22,62,88343.07,4.2,81.0,North America
+F0043,United States,Freelancer.com,Digital Marketing,Entry,2,17.96,31,8281.3,4.4,99.0,Asia
+F0044,Ukraine,PeoplePerHour,Web Development,Entry,0,23.63,21,19347.91,4.3,86.0,North America
+F0045,Nigeria,Fiverr,Digital Marketing,Intermediate,3,43.53,10,6190.49,4.7,95.0,Middle East
+F0046,Brazil,Upwork,Web Development,Entry,2,16.79,10,2099.93,4.5,100.0,North America
+F0047,United Kingdom,Freelancer.com,Translation,Entry,2,14.24,20,9567.53,4.6,74.0,Europe
+F0048,Ukraine,PeoplePerHour,Translation,Intermediate,3,34.85,66,82321.4,4.2,79.0,Asia
+F0049,Ukraine,Freelancer.com,Content Writing,Expert,7,35.84,111,126644.8,5.0,86.0,Europe
+F0050,United States,Upwork,Data Science,Intermediate,3,46.64,32,48056.21,4.3,70.0,Middle East
+F0051,Bangladesh,PeoplePerHour,Translation,Intermediate,4,12.09,28,12006.63,4.8,75.0,Asia
+F0052,Ukraine,Freelancer.com,Mobile App Development,Intermediate,3,57.69,70,156098.56,4.5,90.0,Asia
+F0053,Philippines,Upwork,Data Entry,Entry,1,3.84,5,459.14,4.6,79.0,Middle East
+F0054,Bangladesh,Upwork,Video Editing,Expert,7,63.92,24,55684.51,4.6,83.0,Australia
+F0055,Nigeria,Fiverr,Data Entry,Expert,7,8.79,54,6271.08,5.0,90.0,Europe
+F0056,United States,Fiverr,Video Editing,Expert,8,56.29,21,27123.57,4.2,94.0,Asia
+F0057,Pakistan,Freelancer.com,Mobile App Development,Expert,7,100.58,87,263528.03,4.5,88.0,Middle East
+F0058,Brazil,Fiverr,Data Entry,Entry,1,4.43,27,3878.27,3.9,92.0,Middle East
+F0059,United States,Fiverr,Digital Marketing,Entry,1,21.14,2,1211.56,4.6,84.0,North America
+F0060,India,Fiverr,Video Editing,Intermediate,5,17.65,40,20681.49,4.5,86.0,Australia
+F0061,India,Upwork,Content Writing,Expert,7,34.15,105,112350.13,4.4,95.0,Australia
+F0062,India,Upwork,Mobile App Development,Expert,6,110.73,117,278826.32,4.4,87.0,Europe
+F0063,Nigeria,PeoplePerHour,Translation,Entry,2,15.34,11,5259.27,4.0,73.0,Europe
+F0064,United States,Upwork,Virtual Assistant,Intermediate,5,11.54,28,5620.7,4.3,95.0,Asia
+F0065,United Kingdom,Upwork,Graphic Design,Expert,8,43.48,63,87436.28,4.2,95.0,Europe
+F0066,Egypt,Fiverr,Mobile App Development,Intermediate,4,54.34,8,9205.41,3.9,84.0,Europe
+F0067,Egypt,Upwork,Virtual Assistant,Entry,0,6.84,5,835.8,4.4,94.0,Asia
+F0068,India,Toptal,Digital Marketing,Entry,0,23.94,16,12310.58,4.8,87.0,North America
+F0069,India,Upwork,Web Development,Entry,1,31.55,19,19853.31,4.1,93.0,Middle East
+F0070,Pakistan,Upwork,Web Development,Expert,7,87.65,27,39005.81,4.3,86.0,Asia
+F0071,Nigeria,Upwork,Video Editing,Intermediate,5,19.57,56,15118.12,4.3,98.0,Asia
+F0072,Egypt,Freelancer.com,Data Science,Entry,2,30.7,19,11090.32,4.6,79.0,Asia
+F0073,Pakistan,Freelancer.com,Data Entry,Expert,6,16.46,105,28283.42,4.8,77.0,Middle East
+F0074,Egypt,Fiverr,Web Development,Intermediate,5,35.53,28,17872.44,4.3,81.0,Asia
+F0075,Philippines,Freelancer.com,Content Writing,Entry,0,14.55,1,386.81,4.5,71.0,Asia
+F0076,India,Fiverr,Graphic Design,Intermediate,3,28.84,78,44014.03,4.8,94.0,Asia
+F0077,Pakistan,Upwork,Virtual Assistant,Entry,0,4.09,34,1490.38,4.5,85.0,Middle East
+F0078,United Kingdom,Freelancer.com,Translation,Entry,2,8.9,14,1266.27,5.0,93.0,Asia
+F0079,India,Upwork,Data Entry,Entry,1,3.26,38,2064.05,4.7,93.0,Australia
+F0080,Ukraine,PeoplePerHour,Mobile App Development,Entry,1,35.79,23,11171.32,4.6,99.0,North America
+F0081,Philippines,Upwork,Mobile App Development,Intermediate,3,61.43,10,14014.47,4.6,71.0,North America
+F0082,Egypt,Freelancer.com,Mobile App Development,Intermediate,4,29.19,44,20163.25,4.7,79.0,Middle East
+F0083,Philippines,Freelancer.com,Content Writing,Intermediate,3,10.48,30,6617.09,4.6,81.0,Europe
+F0084,Egypt,Upwork,Translation,Expert,8,47.16,90,109622.0,5.0,84.0,North America
+F0085,Pakistan,Upwork,Video Editing,Intermediate,3,19.63,34,15655.91,4.6,74.0,Europe
+F0086,United Kingdom,PeoplePerHour,Content Writing,Entry,0,9.88,15,4882.13,4.2,89.0,Middle East
+F0087,United States,Freelancer.com,Mobile App Development,Entry,1,22.05,14,3990.18,4.3,90.0,North America
+F0088,Brazil,Fiverr,Translation,Intermediate,5,18.58,38,15279.66,4.5,73.0,North America
+F0089,Egypt,Freelancer.com,Digital Marketing,Entry,2,18.03,29,5658.38,4.4,95.0,Middle East
+F0090,Philippines,PeoplePerHour,Virtual Assistant,Intermediate,3,9.12,74,26542.37,4.2,75.0,Asia
+F0091,United States,Fiverr,Video Editing,Entry,0,17.63,24,6917.02,4.2,96.0,Europe
+F0092,United States,Toptal,Video Editing,Intermediate,5,40.79,62,86781.14,4.8,99.0,North America
+F0093,Egypt,Fiverr,Video Editing,Expert,8,46.98,81,44586.5,4.9,79.0,Middle East
+F0094,Brazil,Toptal,Digital Marketing,Intermediate,5,26.14,66,24955.35,4.1,78.0,Australia
+F0095,Ukraine,PeoplePerHour,Web Development,Expert,7,40.84,0,0.0,,,North America
+F0096,Egypt,Upwork,Translation,Intermediate,5,30.24,74,51241.91,4.3,77.0,Australia
+F0097,United States,Freelancer.com,Mobile App Development,Intermediate,5,36.91,4,5436.31,4.6,81.0,Europe
+F0098,Ukraine,Fiverr,Virtual Assistant,Intermediate,4,9.26,28,4120.46,4.3,95.0,North America
+F0099,Pakistan,Toptal,Content Writing,Intermediate,3,13.02,78,33529.01,4.4,85.0,Middle East
+F0100,Nigeria,PeoplePerHour,Video Editing,Intermediate,4,30.15,56,45854.98,4.5,85.0,Australia
+F0101,Philippines,Upwork,Digital Marketing,Entry,2,12.74,15,3993.96,4.3,92.0,Australia
+F0102,India,Upwork,Web Development,Entry,2,13.22,17,5757.33,4.5,83.0,Middle East
+F0103,United States,Fiverr,Data Entry,Expert,8,14.55,72,24509.59,4.7,83.0,Middle East
+F0104,United Kingdom,PeoplePerHour,Digital Marketing,Entry,0,23.7,2,1219.36,4.6,100.0,North America
+F0105,United Kingdom,Fiverr,Mobile App Development,Entry,0,27.11,10,4414.96,4.5,89.0,Middle East
+F0106,United Kingdom,Freelancer.com,Data Entry,Entry,2,3.42,3,290.51,4.3,70.0,Australia
+F0107,Nigeria,Upwork,Content Writing,Expert,6,31.64,15,7584.71,4.4,77.0,Australia
+F0108,Philippines,Upwork,Content Writing,Expert,8,38.82,9,13080.5,4.3,98.0,North America
+F0109,Bangladesh,PeoplePerHour,Digital Marketing,Intermediate,3,44.07,16,21051.43,4.5,93.0,Australia
+F0110,Egypt,Freelancer.com,Data Science,Intermediate,4,87.92,24,71759.7,4.3,73.0,Australia
+F0111,Egypt,Upwork,Virtual Assistant,Expert,7,9.82,6,1619.46,4.6,99.0,North America
+F0112,India,Fiverr,Virtual Assistant,Intermediate,5,6.56,12,1376.39,4.3,78.0,Europe
+F0113,Pakistan,Fiverr,Content Writing,Entry,0,8.44,16,3356.61,3.6,77.0,Australia
+F0114,Egypt,Upwork,Mobile App Development,Intermediate,4,52.86,50,39105.39,4.3,81.0,Australia
+F0115,United Kingdom,Fiverr,Translation,Intermediate,3,17.74,78,32976.52,4.1,92.0,Europe
+F0116,Philippines,Freelancer.com,Virtual Assistant,Entry,0,8.02,6,1907.64,5.0,75.0,Europe
+F0117,Brazil,Fiverr,Data Entry,Intermediate,3,7.08,72,19219.92,5.0,72.0,Europe
+F0118,United Kingdom,Toptal,Digital Marketing,Entry,0,10.0,16,2786.02,4.4,99.0,Australia
+F0119,Egypt,Upwork,Data Science,Entry,1,32.49,11,6182.98,4.4,94.0,Australia
+F0120,Nigeria,Upwork,Virtual Assistant,Intermediate,3,10.88,26,2996.18,3.9,76.0,Asia
+F0121,Nigeria,Fiverr,Digital Marketing,Expert,6,18.24,90,39697.17,4.2,72.0,Middle East
+F0122,United Kingdom,Upwork,Digital Marketing,Intermediate,3,34.65,30,26737.39,4.6,94.0,North America
+F0123,Philippines,Fiverr,Content Writing,Entry,0,9.97,37,10911.36,4.3,73.0,Middle East
+F0124,India,Upwork,Data Entry,Intermediate,4,5.67,78,9153.47,4.5,93.0,Asia
+F0125,Egypt,Upwork,Content Writing,Entry,1,17.37,10,4032.05,4.4,86.0,North America
+F0126,Ukraine,Toptal,Translation,Entry,1,17.63,15,7050.63,4.5,100.0,Australia
+F0127,Ukraine,Fiverr,Content Writing,Entry,0,9.02,7,2325.64,3.8,79.0,Australia
+F0128,Egypt,Upwork,Digital Marketing,Intermediate,4,27.28,76,20987.38,5.0,79.0,Asia
+F0129,Philippines,Fiverr,Web Development,Entry,1,29.01,15,15958.41,4.9,93.0,Middle East
+F0130,Nigeria,Upwork,Web Development,Intermediate,4,32.31,44,23752.11,4.6,77.0,Europe
+F0131,India,Upwork,Graphic Design,Entry,2,8.86,30,7997.58,5.0,74.0,Asia
+F0132,Bangladesh,Fiverr,Translation,Expert,6,52.06,3,4459.36,4.9,86.0,Asia
+F0133,Philippines,Upwork,Content Writing,Entry,2,6.84,6,642.11,4.3,81.0,Europe
+F0134,Nigeria,Upwork,Data Entry,Entry,2,6.52,33,5435.01,5.0,76.0,Asia
+F0135,United Kingdom,Upwork,Data Science,Intermediate,5,85.76,32,98075.23,4.0,79.0,North America
+F0136,Egypt,Upwork,Translation,Entry,0,8.12,33,5546.97,5.0,85.0,Europe
+F0137,Pakistan,Upwork,Translation,Expert,8,22.77,90,69816.47,4.0,95.0,Middle East
+F0138,Egypt,Upwork,Translation,Intermediate,3,26.6,28,7564.92,4.2,79.0,Asia
+F0139,Pakistan,Fiverr,Data Entry,Intermediate,4,5.94,48,2935.33,4.1,92.0,North America
+F0140,United Kingdom,Upwork,Data Science,Intermediate,4,34.06,56,35088.9,4.5,97.0,Europe
+F0141,United States,Fiverr,Graphic Design,Expert,7,54.78,114,176025.84,4.6,93.0,Australia
+F0142,Pakistan,Freelancer.com,Data Entry,Entry,1,3.69,10,758.39,4.1,91.0,North America
+F0143,Bangladesh,Fiverr,Video Editing,Expert,7,62.12,93,190656.37,4.4,77.0,North America
+F0144,Egypt,Fiverr,Data Entry,Intermediate,3,9.77,38,5494.3,4.5,100.0,North America
+F0145,Nigeria,Upwork,Content Writing,Intermediate,4,17.84,8,1894.15,5.0,84.0,Middle East
+F0146,India,Fiverr,Data Entry,Expert,8,11.62,99,38175.16,4.7,77.0,Middle East
+F0147,Nigeria,PeoplePerHour,Content Writing,Intermediate,3,18.55,10,4699.93,4.2,85.0,North America
+F0148,Philippines,Upwork,Data Science,Intermediate,4,65.23,78,161256.29,4.7,78.0,Middle East
+F0149,Pakistan,Fiverr,Data Entry,Expert,6,9.48,81,15317.97,4.2,76.0,Asia
+F0150,Bangladesh,Upwork,Data Entry,Entry,1,5.16,5,795.14,4.4,80.0,Asia
+F0151,United States,Upwork,Virtual Assistant,Entry,1,8.03,15,2765.39,4.2,80.0,Australia
+F0152,Brazil,Fiverr,Data Entry,Intermediate,3,4.47,8,514.73,4.2,70.0,Asia
+F0153,Bangladesh,Fiverr,Translation,Entry,2,7.7,27,7220.45,4.6,74.0,Australia
+F0154,Nigeria,Freelancer.com,Translation,Entry,0,13.5,35,14796.72,4.8,79.0,Middle East
+F0155,Ukraine,Fiverr,Virtual Assistant,Entry,2,5.65,5,729.84,4.8,96.0,North America
+F0156,Ukraine,Toptal,Graphic Design,Entry,0,7.19,33,9255.82,5.0,90.0,Europe
+F0157,United States,PeoplePerHour,Video Editing,Entry,0,19.3,26,18269.39,4.8,73.0,Australia
+F0158,United Kingdom,Freelancer.com,Mobile App Development,Expert,7,107.06,108,332728.14,4.6,81.0,Australia
+F0159,Pakistan,Fiverr,Web Development,Expert,8,41.26,84,51402.98,5.0,97.0,Australia
+F0160,United States,Upwork,Web Development,Intermediate,3,38.37,32,35003.84,4.4,75.0,Europe
+F0161,Nigeria,Freelancer.com,Video Editing,Expert,7,67.46,117,246796.0,4.1,92.0,Asia
+F0162,United Kingdom,Upwork,Graphic Design,Entry,0,7.04,26,6928.74,4.8,88.0,Europe
+F0163,Egypt,Freelancer.com,Digital Marketing,Expert,6,42.24,51,52884.0,4.5,73.0,Middle East
+F0164,United States,Upwork,Data Science,Expert,8,57.0,48,90488.34,5.0,86.0,Asia
+F0165,Brazil,PeoplePerHour,Digital Marketing,Expert,8,58.09,87,183318.87,4.5,84.0,Europe
+F0166,Nigeria,PeoplePerHour,Data Science,Expert,7,125.96,102,233091.38,4.0,99.0,Australia
+F0167,Nigeria,Freelancer.com,Mobile App Development,Entry,1,25.57,5,1853.16,4.6,78.0,North America
+F0168,India,Upwork,Virtual Assistant,Entry,2,8.83,20,5928.89,4.5,75.0,Australia
+F0169,Ukraine,Fiverr,Data Science,Expert,6,104.68,42,68826.19,4.0,96.0,Europe
+F0170,Philippines,Fiverr,Video Editing,Intermediate,5,12.05,60,7834.82,4.4,89.0,Asia
+F0171,Egypt,Upwork,Translation,Entry,0,10.25,1,159.12,4.7,73.0,Asia
+F0172,India,Upwork,Web Development,Expert,7,27.65,24,14583.16,4.0,89.0,Asia
+F0173,Ukraine,Fiverr,Translation,Intermediate,3,29.57,48,55773.02,4.7,71.0,Australia
+F0174,Egypt,Fiverr,Digital Marketing,Entry,2,22.1,27,9475.36,4.5,85.0,North America
+F0175,Philippines,Fiverr,Digital Marketing,Expert,7,36.24,102,126897.65,4.9,83.0,Australia
+F0176,Philippines,Upwork,Data Science,Entry,0,25.65,9,6497.73,4.4,79.0,Asia
+F0177,Philippines,Upwork,Digital Marketing,Intermediate,3,20.21,40,11780.67,5.0,87.0,North America
+F0178,United Kingdom,Fiverr,Data Science,Entry,1,45.38,36,29924.29,4.4,96.0,Australia
+F0179,Nigeria,Freelancer.com,Mobile App Development,Expert,7,58.69,78,148935.38,4.2,94.0,North America
+F0180,Ukraine,Upwork,Content Writing,Entry,0,4.29,25,2557.9,3.9,92.0,North America
+F0181,United States,Upwork,Data Science,Entry,2,19.38,5,2724.98,4.1,98.0,Middle East
+F0182,United Kingdom,Fiverr,Digital Marketing,Expert,8,31.43,111,118617.54,4.6,79.0,North America
+F0183,Brazil,Fiverr,Virtual Assistant,Intermediate,4,8.53,68,7063.8,3.9,73.0,Asia
+F0184,Egypt,Upwork,Data Entry,Intermediate,4,8.93,22,7002.82,3.9,72.0,Europe
+F0185,Pakistan,Upwork,Digital Marketing,Intermediate,4,23.94,26,22971.67,4.7,96.0,North America
+F0186,Ukraine,Toptal,Video Editing,Entry,1,22.75,21,16826.4,4.8,93.0,Australia
+F0187,Pakistan,Freelancer.com,Translation,Intermediate,5,27.65,78,52856.33,4.1,90.0,Australia
+F0188,Pakistan,Upwork,Data Science,Expert,6,57.22,108,118353.71,4.6,98.0,Asia
+F0189,Bangladesh,PeoplePerHour,Content Writing,Entry,2,16.63,39,19215.73,4.6,92.0,Asia
+F0190,Brazil,Freelancer.com,Content Writing,Entry,0,10.37,36,8139.79,4.6,83.0,Middle East
+F0191,Egypt,Upwork,Web Development,Expert,7,29.06,0,0.0,,,North America
+F0192,United Kingdom,Fiverr,Virtual Assistant,Expert,6,19.04,51,27378.27,4.5,78.0,Europe
+F0193,United Kingdom,Fiverr,Graphic Design,Entry,0,19.03,39,23651.08,4.5,99.0,Middle East
+F0194,Pakistan,Upwork,Data Entry,Entry,2,3.89,26,1471.55,3.9,74.0,Australia
+F0195,United States,Upwork,Graphic Design,Expert,8,57.2,0,0.0,,,Asia
+F0196,Ukraine,Upwork,Data Entry,Entry,1,3.46,1,87.12,4.1,71.0,Middle East
+F0197,Brazil,Upwork,Virtual Assistant,Expert,7,12.99,6,1314.98,4.1,96.0,Europe
+F0198,Egypt,Upwork,Video Editing,Intermediate,3,19.7,40,12987.93,4.5,70.0,North America
+F0199,Nigeria,Fiverr,Mobile App Development,Entry,1,16.58,12,3909.25,4.3,78.0,Australia
+F0200,United States,Fiverr,Data Entry,Entry,2,4.98,16,2346.93,4.9,88.0,Australia
